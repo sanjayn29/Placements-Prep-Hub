@@ -4,12 +4,6 @@
 
 Spreadsheets listing placed students (overall, AIML and super-pack offers) for the 2026 batch. Useful to see which companies hire and what packages they offer.
 
-## 📂 What's Inside
-
-- 📄 2026-AIML.xlsx
-- 📄 2026-OverAll.xlsx
-- 📄 2026-SuperPack.xlsx
-
 ---
 
 # 👨‍💻 Author
